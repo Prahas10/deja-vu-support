@@ -9,7 +9,8 @@ Déjà Vu is a free Forge app for Jira and Jira Service Management, built by an 
 *   Through Atlassian's Teamwork Graph, the pull requests and deployments linked to a promised fix (title, link and status). This is read as the person viewing the issue, so it shows only what that person can already see. Nothing from it is stored.
 
 ## What the app stores
-*   **Issue properties on Jira issues.** Derived facts (for example "this issue is a promised fix for INC-142" and how many sprints it was carried over), and choices people make in the app (a deferral date with an optional reason, and "not the same" choices).
+*   **Issue properties on Jira issues.** Derived facts (for example "this issue is a promised fix for INC-142" and how many sprints it was carried over), and choices people make in the app (a deferral date with an optional reason, and "not the same" choices). For each deferral the app also stores whether the priority was lowered or the fix was taken out of a sprint, the old and new priority names and the old priority's ID, and why no warning was posted when none was.
+*   **A property on the app's own slip warnings.** Which deferral the warning was about and, when a person later undid it (raised the priority back or put the fix back in a sprint), the date and which kind.
 *   **Forge storage.** A log of what the app did (issue key, outcome, the app's reason and timing), kept for 7 days. A daily count of AI calls, kept for 2 days. Cached field settings for the site, kept for 1 hour. The keys of the sample issues the app created.
 
 Déjà Vu does not store Atlassian account IDs, names or email addresses.
